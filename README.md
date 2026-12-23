@@ -1,21 +1,107 @@
-<<<<<<< HEAD
-# React + Vite
+# CodeOrbit 🚀
+### Your Code. Your Universe.
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+CodeOrbit is a browser-based online code editor designed to provide developers with a simple and convenient coding workspace directly in their browser.
 
-Currently, two official plugins are available:
+The goal is to build a modern development environment where users can write, edit, and execute code without needing to install a local code editor.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## ✨ Features
 
-## React Compiler
+- Modern and responsive user interface.
+- Browser-based coding workspace.
+- Code editing environment.
+- Support for multiple programming languages (planned).
+- Code execution functionality (planned).
+- Developer-friendly experience.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## 🛠️ Tech Stack
 
-## Expanding the Oxlint configuration
+**Frontend**
+- React.js
+- JavaScript
+- Vite
+- Tailwind CSS
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
-=======
-# CodeOrbit-Your-Code.Your-Universe.
-A powerful online coding workspace for developers.
->>>>>>> db3c598ee6864af36bfa9a814e26e484e233cfce
+**Backend**
+- Node.js
+- Express.js
+
+**Database**
+- MongoDB
+
+**DevOps & Cloud**
+- Docker
+- AWS
+
+## 📁 Project Structure
+
+```text
+CodeOrbit/
+├── public/
+├── src/
+│   ├── assets/
+│   ├── App.jsx
+│   ├── index.css
+│   └── main.jsx
+├── .gitignore
+├── index.html
+├── package.json
+├── vite.config.js
+└── README.md
+```
+
+## ⚙️ Installation & Setup
+
+1. Clone the repository:
+
+```bash
+git clone https://github.com/abhijeetjha2005/CodeOrbit-Your-Code.Your-Universe.git
+```
+
+2. Navigate to the project directory:
+
+```bash
+cd CodeOrbit
+```
+
+3. Install dependencies:
+
+```bash
+npm install
+```
+
+4. Start the development server:
+
+```bash
+npm run dev
+```
+
+5. Open the local URL displayed in your terminal.
+
+## 🚧 Project Status
+
+Currently under development.
+
+The initial frontend environment has been configured using React, Vite, JavaScript, and Tailwind CSS.
+
+## 🎯 Future Goals
+
+- Integrate a professional code editor.
+- Implement syntax highlighting.
+- Support multiple programming languages.
+- Build secure code execution functionality.
+- Add user authentication.
+- Enable saving and managing code snippets.
+- Containerize application services using Docker.
+- Deploy and manage cloud infrastructure using AWS.
+- Build a scalable and responsive developer workspace.
+
+## 👨‍💻 Author
+
+**Abhijeet Jha**
+
+GitHub: [@abhijeetjha2005](https://github.com/abhijeetjha2005)
+
+---
+
+⭐ If you find this project interesting, consider giving it a star!
